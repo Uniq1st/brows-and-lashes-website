@@ -13,7 +13,6 @@ const galleryImages = [
   { src: "/images/DSC04132.jpg", alt: "Classic lash extensions — natural and wispy", category: "Lashes" },
   { src: "/images/DSC04142.jpg", alt: "Lash extensions result — beautiful full lashes", category: "Lashes" },
   { src: "/images/DSC04141.jpg", alt: "Lash extensions — before and after comparison", category: "Lashes" },
-  { src: "/images/facial-4.jpg", alt: "Professional facial treatment with steam — Babita at UniqSwek", category: "Facials" },
   { src: "/images/facial-5.jpg", alt: "LED light therapy facial at UniqSwek Beauty Studios", category: "Facials" },
   { src: "/images/facial-1.jpg", alt: "Facial treatment — clay mask application at UniqSwek", category: "Facials" },
   { src: "/images/facial-2.jpg", alt: "Steam facial treatment at UniqSwek Beauty Studios", category: "Facials" },

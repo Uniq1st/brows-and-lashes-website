@@ -16,17 +16,6 @@ const team = [
     store: "Both Studios",
   },
   {
-    name: "Babita Sharma",
-    displayName: "Babita",
-    role: "Senior Licensed Technician",
-    initials: "BS",
-    color: "bg-pink-100 text-pink-700",
-    ring: "ring-pink-200",
-    photo: "/images/team/babita.jpg",
-    bio: "Babita is one of our most senior and talented technicians, specializing in hard waxing, ear candling, and nose polishing — along with threading, facials, and lash extensions. Clients who experience her precise, caring technique keep coming back, and it's easy to see why.",
-    store: "Upper East Side",
-  },
-  {
     name: "Sammy",
     role: "Store Manager & Eyelash Extension Specialist",
     initials: "SM",
