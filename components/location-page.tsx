@@ -624,7 +624,7 @@ export async function LocationPage({
             </h2>
             <p className="font-[family-name:var(--font-montserrat)] text-primary-foreground/80 font-light mb-6">
               {hasPackages
-                ? "Buy your threading or waxing visits together. Packages start at $50, plus tax and card fee."
+                ? "Buy your threading or waxing visits together. Packages start at $50 ($51.50 with card fee), plus tax."
                 : "See our bridal and group services."}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

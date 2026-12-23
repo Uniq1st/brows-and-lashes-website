@@ -3,6 +3,8 @@ export type Package = {
   name: string
   /** Base price, before tax and card fee. Same as the salon price. */
   price: number
+  /** Base price + 3% card fee, before tax. New York requires posting the card price. */
+  cardPrice: string
   /**
    * What the client pays online: base price + 8% (5% tax, 3% card fee).
    * Square's checkout shows this as one price, so it must match exactly.
@@ -24,6 +26,7 @@ export const PACKAGES: Package[] = [
     id: "5-eyebrow-threadings",
     name: "5 Eyebrow Threadings",
     price: 50,
+    cardPrice: "51.50",
     checkoutTotal: 54,
     tagline: "Five brow visits, paid once",
     accentColor: "rose",
@@ -34,6 +37,7 @@ export const PACKAGES: Package[] = [
     id: "5-brow-upper-lip-threadings",
     name: "5 Brow + Upper Lip Threadings",
     price: 100,
+    cardPrice: "103",
     checkoutTotal: 108,
     tagline: "Brows and upper lip, every visit",
     accentColor: "amber",
@@ -44,6 +48,7 @@ export const PACKAGES: Package[] = [
     id: "4-brazilian-waxes",
     name: "4 Brazilian Waxes",
     price: 200,
+    cardPrice: "206",
     checkoutTotal: 216,
     tagline: "Regular or CBD wax, your choice",
     accentColor: "violet",

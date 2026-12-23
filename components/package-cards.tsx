@@ -38,7 +38,7 @@ export function PackageCards({ packages }: { packages: Package[] }) {
 
               <p className="text-5xl font-light mb-2">${pkg.price}</p>
               <p className="font-[family-name:var(--font-montserrat)] text-xs mb-4 text-muted-foreground">
-                + tax and card fee
+                ${pkg.cardPrice} with card fee, plus tax
               </p>
               <p className="font-[family-name:var(--font-montserrat)] text-sm font-light mb-6 text-muted-foreground">
                 {pkg.tagline}
@@ -59,7 +59,7 @@ export function PackageCards({ packages }: { packages: Package[] }) {
                 href={pkg.squareUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`Buy ${pkg.name} for $${pkg.price} plus tax and card fee`}
+                aria-label={`Buy ${pkg.name} for $${pkg.price}, $${pkg.cardPrice} with card fee, plus tax`}
                 onClick={() => trackPackageClick(pkg.name, pkg.checkoutTotal)}
                 className="w-full font-[family-name:var(--font-montserrat)] text-sm tracking-wider uppercase py-3 px-6 transition-colors flex items-center justify-center gap-2 bg-primary text-primary-foreground hover:bg-primary/90"
               >

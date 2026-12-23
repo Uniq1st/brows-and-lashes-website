@@ -10,7 +10,7 @@ import { STORES, GIFT_CARD_URL } from "@/lib/stores"
 export const metadata: Metadata = {
   title: "Threading & Waxing Packages | UniqSwek Beauty Studios NYC",
   description:
-    "Prepaid eyebrow threading, upper lip threading and Brazilian wax packages from $50 plus tax and card fee. Buy online and use at Brows & Lashes on the Upper East Side.",
+    "Prepaid eyebrow threading, upper lip threading and Brazilian wax packages from $50 ($51.50 with card fee), plus tax. Buy online and use at Brows & Lashes on the Upper East Side.",
 }
 
 const faqItems = [

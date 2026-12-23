@@ -25,7 +25,7 @@ export const PROMOTIONS: Promo[] = [
   {
     id: "packages",
     active: false,
-    message: "🌟 New! Prepaid threading and waxing packages from $50, plus tax and card fee. Upper East Side only.",
+    message: "🌟 New! Prepaid threading and waxing packages from $50 ($51.50 with card fee), plus tax. Upper East Side only.",
     ctaText: "See packages →",
     ctaHref: "/packages",
   },
