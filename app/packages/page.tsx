@@ -19,10 +19,6 @@ const faqItems = [
     a: "You pay once and get a set number of visits. There's no subscription and no monthly charge.",
   },
   {
-    q: "What will I pay at checkout?",
-    a: "The package price plus 8%, which is 5% tax and a 3% card fee. Square's checkout shows the total as one price, so a $50 package appears as $54.",
-  },
-  {
     q: "Where can I use my package?",
     a: "Packages are for our Upper East Side studio, Brows & Lashes, at 1240 Lexington Avenue. They can't be used at our Ridgewood studio.",
   },
@@ -91,7 +87,7 @@ export default function PackagesPage() {
                 {
                   step: "01",
                   title: "Choose your package",
-                  body: "Pick the visits that match your routine. Each one shows its price and your total at checkout.",
+                  body: "Pick the visits that match your routine. Tax and card fee are added to the price.",
                 },
                 {
                   step: "02",
