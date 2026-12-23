@@ -1,6 +1,8 @@
 import Link from "next/link"
-import { Instagram, MapPin } from "lucide-react"
+import { Instagram, MapPin, Mail } from "lucide-react"
 import { STORES } from "@/lib/stores"
+
+const MAILING_LIST_URL = "https://squareup.com/outreach/w48zij/subscribe"
 
 function YelpIcon({ className }: { className?: string }) {
   return (
@@ -66,6 +68,16 @@ export function Footer() {
                 </div>
               ))}
             </div>
+
+            <a
+              href={MAILING_LIST_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 mt-6 font-[family-name:var(--font-montserrat)] text-sm text-background/70 hover:text-background transition-colors"
+            >
+              <Mail className="w-4 h-4" />
+              Join Our Mailing List
+            </a>
           </div>
 
           {/* Our Studios */}
