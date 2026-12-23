@@ -139,8 +139,17 @@ interface SquareError {
 }
 
 /**
- * Fetch all appointment services for a store from the Square Catalog.
- * Returns an array sorted alphabetically by category then name.
+ * Services still listed in Square that shouldn't show on the website.
+ * Matched on the exact Square item name, per store. Remove an entry once the
+ * service has been deleted in that store's Square account.
+ */
+const HIDDEN_SERVICES: Partial<Record<SquareStoreId, string[]>> = {
+  "eyebrow-shape": ["Unlimited Eyebrow Threading"],
+}
+
+/**
+ * Fetch all appointment services for a store from the Square Catalog,
+ * leaving out HIDDEN_SERVICES. Returns an array sorted alphabetically by category then name.
  */
 export async function getServices(storeId: SquareStoreId): Promise<SquareService[]> {
   const results: SquareService[] = []
@@ -187,6 +196,8 @@ export async function getServices(storeId: SquareStoreId): Promise<SquareService
       continue
 
     const item = obj.item_data
+    if (HIDDEN_SERVICES[storeId]?.includes(item.name?.trim() ?? "")) continue
+
     const categoryName = item.category_id
       ? (categoryNames[item.category_id] ?? "Services")
       : "Services"
