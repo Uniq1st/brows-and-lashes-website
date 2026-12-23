@@ -1,9 +1,13 @@
 export type Package = {
   id: string
   name: string
-  /** What the client pays online, tax included. Must match the Square checkout. */
+  /** Base price, before tax and card fee. Same as the salon price. */
   price: number
-  visits: number
+  /**
+   * What the client pays online: base price + 8% (5% tax, 3% card fee).
+   * Square's checkout shows this as one price, so it must match exactly.
+   */
+  checkoutTotal: number
   tagline: string
   accentColor: "rose" | "amber" | "violet"
   includes: string[]
@@ -19,8 +23,8 @@ export const PACKAGES: Package[] = [
   {
     id: "5-eyebrow-threadings",
     name: "5 Eyebrow Threadings",
-    price: 54,
-    visits: 5,
+    price: 50,
+    checkoutTotal: 54,
     tagline: "Five brow visits, paid once",
     accentColor: "rose",
     includes: ["5 prepaid Eyebrow Thread visits"],
@@ -29,8 +33,8 @@ export const PACKAGES: Package[] = [
   {
     id: "5-brow-upper-lip-threadings",
     name: "5 Brow + Upper Lip Threadings",
-    price: 108,
-    visits: 5,
+    price: 100,
+    checkoutTotal: 108,
     tagline: "Brows and upper lip, every visit",
     accentColor: "amber",
     includes: ["5 prepaid visits", "Eyebrow Thread and Upper Lip Thread at each visit"],
@@ -39,8 +43,8 @@ export const PACKAGES: Package[] = [
   {
     id: "4-brazilian-waxes",
     name: "4 Brazilian Waxes",
-    price: 216,
-    visits: 4,
+    price: 200,
+    checkoutTotal: 216,
     tagline: "Regular or CBD wax, your choice",
     accentColor: "violet",
     includes: ["4 prepaid visits", "Regular Brazilian Wax or Brazilian CBD Wax"],

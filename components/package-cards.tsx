@@ -21,7 +21,6 @@ export function PackageCards({ packages }: { packages: Package[] }) {
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         {packages.map((pkg) => {
           const styles = accentStyles[pkg.accentColor]
-          const perVisit = (pkg.price / pkg.visits).toFixed(2).replace(/\.00$/, "")
 
           return (
             <div
@@ -37,18 +36,16 @@ export function PackageCards({ packages }: { packages: Package[] }) {
                 {pkg.name}
               </h2>
 
-              <div className="mb-2">
-                <span className="text-5xl font-light">${pkg.price}</span>
-                <span className="font-[family-name:var(--font-montserrat)] text-sm ml-2 text-muted-foreground">
-                  tax included
-                </span>
-              </div>
+              <p className="text-5xl font-light mb-2">${pkg.price}</p>
+              <p className="font-[family-name:var(--font-montserrat)] text-sm mb-4 text-foreground">
+                + 8% tax and card fee, ${pkg.checkoutTotal} total at checkout
+              </p>
               <p className="font-[family-name:var(--font-montserrat)] text-sm font-light mb-6 text-muted-foreground">
                 {pkg.tagline}
               </p>
 
               <ul className="space-y-3 mb-8 flex-1">
-                {[...pkg.includes, `$${perVisit} per visit`, "Use within 12 months"].map((item) => (
+                {[...pkg.includes, "Use within 12 months"].map((item) => (
                   <li key={item} className="flex items-start gap-3">
                     <Check className={cn("w-4 h-4 mt-0.5 shrink-0", styles.check)} />
                     <span className="font-[family-name:var(--font-montserrat)] text-sm font-light text-foreground">
@@ -62,8 +59,8 @@ export function PackageCards({ packages }: { packages: Package[] }) {
                 href={pkg.squareUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`Buy ${pkg.name} for $${pkg.price}`}
-                onClick={() => trackPackageClick(pkg.name, pkg.price)}
+                aria-label={`Buy ${pkg.name} for $${pkg.price} plus tax and card fee, $${pkg.checkoutTotal} total`}
+                onClick={() => trackPackageClick(pkg.name, pkg.checkoutTotal)}
                 className="w-full font-[family-name:var(--font-montserrat)] text-sm tracking-wider uppercase py-3 px-6 transition-colors flex items-center justify-center gap-2 bg-primary text-primary-foreground hover:bg-primary/90"
               >
                 Buy <ArrowRight className="w-3 h-3" />

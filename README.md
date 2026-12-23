@@ -122,7 +122,7 @@ export const STORES = [
 ```
 
 ### `lib/packages.ts` — Prepaid Packages + Square Links
-Defines the packages shown on `/packages`: name, online price (tax included), number of visits and Square payment link. Packages are sold through the Brows & Lashes Square account, so they work at the Upper East Side studio only. If a price or link changes in Square, update it here too.
+Defines the packages shown on `/packages`: name, base price, online checkout total (base price + 8% tax and card fee) and Square payment link. Packages are sold through the Brows & Lashes Square account, so they work at the Upper East Side studio only. If a price or link changes in Square, update it here too.
 
 ### `lib/promotions.ts` — Promo Banner
 Controls the banner that appears at the top of every page. Only the **first** `active: true` entry shows. Switch promos by toggling `active`.

@@ -10,13 +10,17 @@ import { STORES, GIFT_CARD_URL } from "@/lib/stores"
 export const metadata: Metadata = {
   title: "Threading & Waxing Packages | UniqSwek Beauty Studios NYC",
   description:
-    "Prepaid eyebrow threading, upper lip threading and Brazilian wax packages from $54, tax included. Buy online and use at Brows & Lashes on the Upper East Side.",
+    "Prepaid eyebrow threading, upper lip threading and Brazilian wax packages from $50 plus tax and card fee. Buy online and use at Brows & Lashes on the Upper East Side.",
 }
 
 const faqItems = [
   {
     q: "How do packages work?",
     a: "You pay once and get a set number of visits. There's no subscription and no monthly charge.",
+  },
+  {
+    q: "What will I pay at checkout?",
+    a: "The package price plus 8%, which is 5% tax and a 3% card fee. Square's checkout shows the total as one price, so a $50 package appears as $54.",
   },
   {
     q: "Where can I use my package?",
@@ -87,7 +91,7 @@ export default function PackagesPage() {
                 {
                   step: "01",
                   title: "Choose your package",
-                  body: "Pick the visits that match your routine. The price you see already includes tax.",
+                  body: "Pick the visits that match your routine. Each one shows its price and your total at checkout.",
                 },
                 {
                   step: "02",
