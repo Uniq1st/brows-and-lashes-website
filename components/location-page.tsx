@@ -67,6 +67,7 @@ export async function LocationPage({
   const categories = Array.from(servicesByCategory.keys())
 
   const activePromo = getActivePromo()
+  const hasPackages = store.id === "brows-and-lashes"
   const bookingUrl = activePromo?.promoBookingUrls?.[store.id] ?? store.bookingUrl
 
   return (
@@ -615,20 +616,26 @@ export async function LocationPage({
           </div>
         </section>
 
-        {/* ── Memberships CTA ── */}
+        {/* ── Packages CTA (packages are sold for the Upper East Side studio only) ── */}
         <section className="py-16 bg-primary text-primary-foreground text-center">
           <div className="max-w-2xl mx-auto px-6">
-            <h2 className="text-3xl font-light mb-4">Visit us monthly?</h2>
+            <h2 className="text-3xl font-light mb-4">
+              {hasPackages ? "Visit us often?" : "Planning a celebration?"}
+            </h2>
             <p className="font-[family-name:var(--font-montserrat)] text-primary-foreground/80 font-light mb-6">
-              Save every visit with an UniqSwek membership. Starting at $25/month.
+              {hasPackages
+                ? "Buy your threading or waxing visits together. Packages start at $54, tax included."
+                : "See our bridal and group services."}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link
-                href="/memberships"
-                className="inline-flex items-center justify-center gap-2 border border-primary-foreground/40 px-8 py-4 font-[family-name:var(--font-montserrat)] text-sm tracking-wider uppercase hover:bg-primary-foreground hover:text-primary transition-colors"
-              >
-                See Memberships <ArrowRight className="w-4 h-4" />
-              </Link>
+              {hasPackages && (
+                <Link
+                  href="/packages"
+                  className="inline-flex items-center justify-center gap-2 border border-primary-foreground/40 px-8 py-4 font-[family-name:var(--font-montserrat)] text-sm tracking-wider uppercase hover:bg-primary-foreground hover:text-primary transition-colors"
+                >
+                  See Packages <ArrowRight className="w-4 h-4" />
+                </Link>
+              )}
               <Link
                 href="/bridal"
                 className="inline-flex items-center justify-center gap-2 border border-primary-foreground/40 px-8 py-4 font-[family-name:var(--font-montserrat)] text-sm tracking-wider uppercase hover:bg-primary-foreground hover:text-primary transition-colors"

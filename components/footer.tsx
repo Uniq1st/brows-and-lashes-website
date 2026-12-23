@@ -112,7 +112,7 @@ export function Footer() {
             </h4>
             <ul className="space-y-3">
               {[
-                { href: "/memberships", label: "✦ Memberships" },
+                { href: "/packages", label: "✦ Packages" },
                 { href: "/shop", label: "Shop" },
                 { href: "/bridal", label: "Bridal & Groups" },
                 { href: "/manhattan", label: "Upper East Side Studio" },
