@@ -182,8 +182,8 @@ export default function TermsPage() {
               <div className="mt-4 space-y-1">
                 <p>
                   Email:{" "}
-                  <a href="mailto:browsandlashesbyuniqswek@gmail.com" className="text-primary underline underline-offset-2 hover:opacity-80">
-                    browsandlashesbyuniqswek@gmail.com
+                  <a href="mailto:info@uniqswek.com" className="text-primary underline underline-offset-2 hover:opacity-80">
+                    info@uniqswek.com
                   </a>
                 </p>
                 <p>

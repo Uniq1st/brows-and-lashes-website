@@ -169,7 +169,7 @@ export function TeamSection() {
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="mailto:uniqueupreti44@gmail.com?subject=Job Application — UniqSwek Beauty Studios"
+                href="mailto:info@uniqswek.com?subject=Job Application — UniqSwek Beauty Studios"
                 className="inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground px-8 py-4 font-[family-name:var(--font-montserrat)] text-sm tracking-widest uppercase hover:bg-primary/90 transition-colors"
               >
                 <Mail className="w-4 h-4" />

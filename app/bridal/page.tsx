@@ -62,9 +62,7 @@ function InquiryForm({ store }: { store: typeof STORES[number] }) {
   const [form, setForm] = useState({ name: "", email: "", phone: "", date: "", guests: "", message: "" })
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle")
 
-  const studioEmail = store.id === "brows-and-lashes"
-    ? "browsandlashesbyuniqswek@gmail.com"
-    : "eyebrowshapebyuniqswek@gmail.com"
+  const studioEmail = "bookings@uniqswek.com"
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
@@ -309,8 +307,8 @@ export default function BridalPage() {
             {/* Direct contacts */}
             <div className="mt-10 grid sm:grid-cols-2 gap-4">
               {[
-                { store: STORES[0], email: "browsandlashesbyuniqswek@gmail.com" },
-                { store: STORES[1], email: "eyebrowshapebyuniqswek@gmail.com" },
+                { store: STORES[0], email: "bookings@uniqswek.com" },
+                { store: STORES[1], email: "bookings@uniqswek.com" },
               ].map(({ store, email }) => (
                 <div key={store.id} className="border border-border p-5">
                   <p className="font-[family-name:var(--font-montserrat)] text-xs tracking-wider uppercase text-primary mb-3">{store.neighborhood}</p>

@@ -100,14 +100,12 @@ export function ContactSection() {
                 <Mail className="w-5 h-5 text-primary" />
               </div>
               <div>
-                <h4 className="text-lg font-medium mb-2">Website</h4>
+                <h4 className="text-lg font-medium mb-2">Email</h4>
                 <a
-                  href="https://uniqswek.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href="mailto:info@uniqswek.com"
                   className="font-[family-name:var(--font-montserrat)] text-muted-foreground font-light hover:text-primary transition-colors"
                 >
-                  uniqswek.com
+                  info@uniqswek.com
                 </a>
               </div>
             </div>

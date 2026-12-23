@@ -141,8 +141,8 @@ export default function PrivacyPage() {
               </ul>
               <p className="mt-3">
                 To exercise any of these rights, contact us at{" "}
-                <a href="mailto:browsandlashesbyuniqswek@gmail.com" className="text-primary underline underline-offset-2 hover:opacity-80">
-                  browsandlashesbyuniqswek@gmail.com
+                <a href="mailto:info@uniqswek.com" className="text-primary underline underline-offset-2 hover:opacity-80">
+                  info@uniqswek.com
                 </a>
                 .
               </p>
@@ -173,8 +173,8 @@ export default function PrivacyPage() {
                 <p>Eyebrow Shape: 59-15 71st Ave, Ridgewood, NY 11385</p>
                 <p>
                   Email:{" "}
-                  <a href="mailto:browsandlashesbyuniqswek@gmail.com" className="text-primary underline underline-offset-2 hover:opacity-80">
-                    browsandlashesbyuniqswek@gmail.com
+                  <a href="mailto:info@uniqswek.com" className="text-primary underline underline-offset-2 hover:opacity-80">
+                    info@uniqswek.com
                   </a>
                 </p>
                 <p>
