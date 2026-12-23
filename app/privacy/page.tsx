@@ -74,7 +74,7 @@ export default function PrivacyPage() {
                 <li>Respond to inquiries submitted via our contact or bridal forms</li>
                 <li>Send promotional emails and special offers (only if you opted in via our email signup)</li>
                 <li>Improve our website and understand how visitors use it</li>
-                <li>Process payments and manage membership subscriptions</li>
+                <li>Process payments and manage packages and memberships</li>
               </ul>
             </section>
 
@@ -92,7 +92,7 @@ export default function PrivacyPage() {
               <h2 className="font-medium text-foreground text-base mb-3">5. Third-Party Services</h2>
               <p className="mb-3">Our website and business operations use the following third-party services, each with their own privacy policies:</p>
               <ul className="space-y-2 list-disc pl-5">
-                <li><span className="font-medium text-foreground">Square</span> — online booking, payments, and memberships (squareup.com)</li>
+                <li><span className="font-medium text-foreground">Square</span> — online booking, payments, packages, and memberships (squareup.com)</li>
                 <li><span className="font-medium text-foreground">Formspree</span> — email form submissions (formspree.io)</li>
                 <li><span className="font-medium text-foreground">Google Analytics 4</span> — website analytics (google.com/analytics)</li>
                 <li><span className="font-medium text-foreground">Vercel Analytics</span> — website performance (vercel.com)</li>

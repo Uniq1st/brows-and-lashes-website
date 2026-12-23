@@ -1,4 +1,4 @@
-// Shared gift card URL (e.g. for the memberships page footer note)
+// Shared gift card URL (e.g. for the packages page)
 // Each store also has its own giftCardUrl for store-specific links.
 export const GIFT_CARD_URL = "https://app.squareup.com/gift/MLYHY6BNH9Q3R/order"
 

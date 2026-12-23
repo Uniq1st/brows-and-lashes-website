@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 }
 
 export default function TermsPage() {
-  const updated = "May 13, 2025"
+  const updated = "December 23, 2026"
 
   return (
     <>
@@ -74,8 +74,21 @@ export default function TermsPage() {
             </section>
 
             <section>
-              <h2 className="font-medium text-foreground text-base mb-3">4. Memberships &amp; Subscriptions</h2>
+              <h2 className="font-medium text-foreground text-base mb-3">4. Packages &amp; Memberships</h2>
               <ul className="space-y-2 list-disc pl-5">
+                <li>
+                  Packages are a set number of prepaid visits, paid in full at purchase. They do not renew.
+                </li>
+                <li>
+                  Packages must be used within 12 months of purchase, are non-refundable, and cannot be combined with
+                  other offers.
+                </li>
+                <li>
+                  Packages sold on this website can be used only at Brows &amp; Lashes by UniqSwek (Manhattan).
+                </li>
+                <li>
+                  We no longer offer new monthly memberships. The terms below apply to existing members.
+                </li>
                 <li>
                   Memberships are billed monthly through Square and auto-renew until cancelled.
                 </li>

@@ -34,7 +34,7 @@ UniqSwek Beauty Studios is founded and owned by **Swekchha Luitel**. What starte
 | Deployment | [Vercel](https://vercel.com) — auto-deploys on push to `main` |
 | Analytics | Google Analytics 4 (G-0WNZS7QG0N) + Vercel Analytics |
 | Booking | Square Appointments (external) |
-| Memberships | Square Subscriptions (external checkout links) |
+| Packages | Square payment links (external checkout) |
 | Payments | Square (processed externally — no card data on site) |
 | Forms | [Formspree](https://formspree.io) (endpoint: `xbdwbldn`) |
 | Instagram Feed | [Behold.so](https://behold.so) web component (UES only) |
@@ -52,7 +52,7 @@ brows-and-lashes-website/
 │   ├── page.tsx                    # Home page
 │   ├── manhattan/page.tsx          # UES location page
 │   ├── ridgewood/page.tsx          # Ridgewood location page
-│   ├── memberships/page.tsx        # Memberships page (pulls from Square API)
+│   ├── packages/page.tsx           # Prepaid packages page
 │   ├── bridal/page.tsx             # Bridal & group bookings + inquiry form
 │   ├── privacy/page.tsx            # Privacy Policy (/privacy)
 │   └── terms/page.tsx              # Terms of Service (/terms)
@@ -72,7 +72,7 @@ brows-and-lashes-website/
 │
 ├── lib/                            # Data and API clients
 │   ├── stores.ts                   # ⭐ Single source of truth for both stores
-│   ├── memberships.ts              # ⭐ Membership tiers + Square checkout URLs
+│   ├── packages.ts                 # ⭐ Prepaid packages + Square payment links
 │   ├── promotions.ts               # ⭐ Promo banner system (set active: true to show)
 │   ├── services.ts                 # Service catalog (prices, descriptions)
 │   └── square.ts                   # Square API client (per-store, server-side)
@@ -121,22 +121,8 @@ export const STORES = [
 ]
 ```
 
-### `lib/memberships.ts` — Membership Tiers + Square Links
-Defines the membership plans shown on `/memberships`. Update `squareUrl` with the Square subscription checkout link for each plan.
-
-```ts
-// UES plans (Square links are live)
-export const UES_MEMBERSHIPS = [
-  { name: "Unlimited Threading", price: 29.99, squareUrl: "https://square.link/u/yHVmuqxb" },
-  { name: "Unlimited Facials",   price: 100,   squareUrl: "https://square.link/u/n7ijmZS8" },
-]
-
-// Ridgewood plans (add Square links when plans are created in Square Dashboard)
-export const RIDGEWOOD_MEMBERSHIPS = [
-  { name: "Unlimited Threading", price: 29.99, squareUrl: "#" }, // ← paste URL here
-  { name: "Unlimited Facials",   price: 100,   squareUrl: "#" }, // ← paste URL here
-]
-```
+### `lib/packages.ts` — Prepaid Packages + Square Links
+Defines the packages shown on `/packages`: name, base price, card price (base price + 3% card fee), online checkout total (base price + 8% tax and card fee) and Square payment link. Packages are sold through the Brows & Lashes Square account, so they work at the Upper East Side studio only. If a price or link changes in Square, update it here too.
 
 ### `lib/promotions.ts` — Promo Banner
 Controls the banner that appears at the top of every page. Only the **first** `active: true` entry shows. Switch promos by toggling `active`.
@@ -177,8 +163,8 @@ For social automation, secrets live in **GitHub Secrets** (Settings → Secrets 
 Edit `lib/promotions.ts` → set `active: true` → push to GitHub → deploys in ~60 seconds.
 > Ask Claude: *"Switch the promo to [X]"* — takes 2 minutes.
 
-### Memberships
-Live Square subscription checkout links for UES. Ridgewood links pending (create plans in Square Dashboard → paste URLs into `lib/memberships.ts`).
+### Packages
+Three prepaid packages with Square payment links, for the Upper East Side studio. `/memberships` redirects to `/packages`.
 
 ### Bridal & Group Bookings
 Inquiry form at `/bridal` submits via Formspree (`xbdwbldn`). Submissions land in `browsandlashesbyuniqswek@gmail.com`.
@@ -215,11 +201,10 @@ Quick start:
 ```
 Push to GitHub → live in 60 seconds.
 
-### Add a new membership tier
-1. Create the plan in Square Dashboard (correct account)
-2. Copy the "Share link" URL
-3. Add to `lib/memberships.ts` → `UES_MEMBERSHIPS` or `RIDGEWOOD_MEMBERSHIPS`
-4. Push
+### Add or change a package
+1. Create the package in Square Dashboard and copy its payment link
+2. Update `lib/packages.ts`
+3. Push
 
 ### Add before/after photos
 Drop files into `public/images/before-after/` named `ba-1-before.jpg`, `ba-1-after.jpg`, etc.
@@ -267,7 +252,7 @@ rm -f ~/brows-and-lashes-website/.git/HEAD.lock ~/brows-and-lashes-website/.git/
 
 | Service | Purpose | Where to manage |
 |---|---|---|
-| Square (UES) | Booking, payments, memberships | [squareup.com](https://squareup.com) |
+| Square (UES) | Booking, payments, packages | [squareup.com](https://squareup.com) |
 | Square (Ridgewood) | Booking, payments | [squareup.com](https://squareup.com) |
 | Formspree | Email capture + bridal form | [formspree.io](https://formspree.io) — endpoint `xbdwbldn` |
 | Behold.so | Live Instagram feed (UES) | [behold.so](https://behold.so) |

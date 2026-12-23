@@ -108,13 +108,13 @@ export function Navigation() {
               </DropdownMenuContent>
             </DropdownMenu>
 
-            {/* Memberships highlight */}
+            {/* Packages highlight */}
             <Link
-              href="/memberships"
+              href="/packages"
               className="text-sm font-[family-name:var(--font-montserrat)] tracking-wider uppercase text-primary font-medium flex items-center gap-1 hover:opacity-80 transition-opacity"
             >
               <Sparkles className="w-3 h-3" />
-              Memberships
+              Packages
             </Link>
 
             {/* Bridal highlight */}
@@ -228,14 +228,14 @@ export function Navigation() {
                   ))}
                 </div>
 
-                {/* Memberships */}
+                {/* Packages */}
                 <Link
-                  href="/memberships"
+                  href="/packages"
                   onClick={() => setIsOpen(false)}
                   className="flex items-center gap-2 font-[family-name:var(--font-montserrat)] text-lg tracking-wider uppercase text-primary font-medium"
                 >
                   <Sparkles className="w-4 h-4" />
-                  Memberships
+                  Packages
                 </Link>
 
                 {/* Bridal */}

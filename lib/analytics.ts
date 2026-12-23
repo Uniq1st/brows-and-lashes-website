@@ -99,16 +99,17 @@ export function trackInstagram(store: string) {
   })
 }
 
-// ─── Membership ───────────────────────────────────────────────────────────────
+// ─── Packages ───────────────────────────────────────────────────────────────
 
 /**
- * Fire when a user clicks "Join [Plan]" on the memberships page.
+ * Fire when a user clicks "Buy" on the packages page.
  */
-export function trackMembershipClick(planName: string, store: string) {
+export function trackPackageClick(packageName: string, price: number) {
   gtag("event", "begin_checkout", {
-    plan: planName,
-    store,
+    package: packageName,
+    value: price,
+    currency: "USD",
     event_category: "revenue",
-    event_label: `${store} · ${planName}`,
+    event_label: packageName,
   })
 }
