@@ -45,6 +45,16 @@ const team = [
     bio: "Gita is one of the kindest people you'll meet, and clients at our Ridgewood studio adore her for it. She's especially skilled at threading, with a clean, precise technique that keeps clients coming back.",
     store: "Ridgewood",
   },
+  {
+    name: "Rubina K",
+    role: "Licensed Technician",
+    initials: "RK",
+    color: "bg-amber-100 text-amber-700",
+    ring: "ring-amber-200",
+    photo: null,
+    bio: "Rubina brings 12 years of experience to every appointment, along with a warm, communicative style that puts clients at ease. She takes her time with each service, and it shows — the result is always precise and polished.",
+    store: "Upper East Side",
+  },
 ]
 
 export function TeamSection() {
