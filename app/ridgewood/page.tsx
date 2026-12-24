@@ -4,16 +4,16 @@ import { STORES } from "@/lib/stores"
 import { ridgewoodServices, buildServiceListItems } from "@/lib/services"
 
 export const metadata: Metadata = {
-  title: "Eyebrow Threading & Lash Extensions Ridgewood Queens | Eyebrow Shape by UniqSwek",
+  title: "Eyebrow Threading Ridgewood Queens | #1 on Google Maps | Eyebrow Shape by UniqSwek",
   description:
-    "Top-rated eyebrow threading, lash extensions, waxing & facials in Ridgewood, Queens NYC. At 59-15 71st Ave. Licensed cosmetologists, competitive prices, walk-ins welcome.",
-  keywords: "eyebrow threading Ridgewood Queens, threading salon Ridgewood NY, lash extensions Queens NYC, beauty salon Ridgewood 11385, threading near me Queens, eyebrow shape Ridgewood, waxing Ridgewood Queens, facials Ridgewood NY, brow shaping Queens, UniqSwek Ridgewood, eyebrow threading Maspeth, threading Glendale Queens",
+    "Ranked #1 beauty salon on Google Maps in Ridgewood, Queens. Expert eyebrow threading, lash extensions, waxing & facials at 59-15 71st Ave. 5-star rated, walk-ins welcome.",
+  keywords: "eyebrow threading Ridgewood Queens, threading salon Ridgewood NY, lash extensions Queens NYC, beauty salon Ridgewood 11385, threading near me Queens, eyebrow shape Ridgewood, waxing Ridgewood Queens, facials Ridgewood NY, brow shaping Queens, UniqSwek Ridgewood, eyebrow threading Maspeth, threading Glendale Queens, number 1 salon Ridgewood",
   alternates: {
     canonical: "https://uniqswek.com/ridgewood",
   },
   openGraph: {
-    title: "Eyebrow Threading & Lash Extensions Ridgewood Queens | Eyebrow Shape by UniqSwek",
-    description: "Top-rated eyebrow threading, lash extensions, waxing & facials in Ridgewood, Queens. 59-15 71st Ave. Walk-ins welcome.",
+    title: "Eyebrow Threading Ridgewood Queens | #1 on Google Maps | Eyebrow Shape by UniqSwek",
+    description: "Ranked #1 beauty salon on Google Maps in Ridgewood, Queens. 5-star rated threading, lash extensions, waxing & facials. 59-15 71st Ave. Walk-ins welcome.",
     url: "https://uniqswek.com/ridgewood",
     siteName: "UniqSwek Beauty Studios",
     locale: "en_US",
@@ -55,7 +55,7 @@ export default function RidgewoodPage() {
       store={store}
       storeId="eyebrow-shape"
       teamMembers={ridgewoodTeam}
-      heroTagline="Bringing UniqSwek's signature precision threading and lash artistry to Ridgewood, Queens."
+      heroTagline="Ranked #1 beauty salon on Google Maps in Ridgewood, Queens. 5-star rated threading, waxing & lash artistry."
       neighborhoodDesc="Our Ridgewood studio at 59-15 71st Avenue brings the same standard of expert beauty services to Queens. Founded by Swekchha Luitel (Swek) with the same vision that made our Manhattan studio a neighborhood favorite — precision, care, and a genuinely welcoming environment. Easy street parking and close to the M train."
       interiorPhotos={[
         "/images/interior-ridgewood-1.jpg",
