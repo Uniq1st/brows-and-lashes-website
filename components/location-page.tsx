@@ -7,6 +7,7 @@ import type { Store } from "@/lib/stores"
 import { getServices } from "@/lib/square"
 import type { SquareStoreId, SquareService } from "@/lib/square"
 import { getActivePromo } from "@/lib/promotions"
+import { getPlaceRating } from "@/lib/google-reviews"
 
 function YelpIcon({ className }: { className?: string }) {
   return (
@@ -65,6 +66,13 @@ export async function LocationPage({
   const hasSquareServices = squareServices.length > 0
   const servicesByCategory = groupByCategory(squareServices)
   const categories = Array.from(servicesByCategory.keys())
+
+  // Live Google rating for this location — falls back to a static "5.0" below if unavailable
+  const placeId =
+    storeId === "brows-and-lashes"
+      ? process.env.GOOGLE_PLACE_ID_UES
+      : process.env.GOOGLE_PLACE_ID_RIDGEWOOD
+  const placeRating = placeId ? await getPlaceRating(placeId) : null
 
   const activePromo = getActivePromo()
   const hasPackages = store.id === "brows-and-lashes"
@@ -184,10 +192,21 @@ export async function LocationPage({
               </p>
               <div className="flex items-center gap-3 mt-8">
                 {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-5 h-5 fill-[#FBBC04] text-[#FBBC04]" />
+                  <Star
+                    key={i}
+                    className={`w-5 h-5 ${
+                      i < Math.round(placeRating?.rating ?? 5)
+                        ? "fill-[#FBBC04] text-[#FBBC04]"
+                        : "text-muted-foreground/30"
+                    }`}
+                  />
                 ))}
                 <span className="font-[family-name:var(--font-montserrat)] text-sm text-muted-foreground">
-                  5.0 on Google
+                  {placeRating
+                    ? `${placeRating.rating.toFixed(1)} on Google${
+                        placeRating.reviewCount ? ` (${placeRating.reviewCount}+ reviews)` : ""
+                      }`
+                    : "5.0 on Google"}
                 </span>
                 <a
                   href={store.googleReviewUrl}
